@@ -1,0 +1,15 @@
+Library/
+Temp/
+Obj/
+Logs/
+Build/
+Builds/
+UserSettings/
+*.csproj
+*.sln
+*.apk
+*.aab
+.vs/
+Assets/_Recovery/
+Assets/_Recovery.meta
+.utmp/
